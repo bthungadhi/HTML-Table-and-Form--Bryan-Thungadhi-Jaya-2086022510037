@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Pendaftaran OSIS</title>
+</head>
+<body style="background-color: white;">
+    <table border="1" cellspacing="0" cellpadding="0" width="600" align="center">
+        <tr>
+            <td>
+                <table border="0" cellspacing="0" cellpadding="10" width="100%" style="background-color: blue;">
+                    <tr>
+                        <td style="color: white; font-weight: bold;" align="center">FORM PENDAFTARAN OSIS</td>
+                    </tr>
+                </table>
+
+                <form action="#" method="post" enctype="multipart/form-data">
+                    <table border="0" cellspacing="0" cellpadding="12" width="100%">
+                        <tr>
+                            <td width="220">Nama Lengkap</td>
+                            <td><input type="text" name="nama_lengkap" placeholder="Nama Lengkap" size="30"></td>
+                        </tr>
+                        <tr>
+                            <td>Nama Panggilan</td>
+                            <td><input type="text" name="nama_panggilan" placeholder="Nama Panggilan" size="30"></td>
+                        </tr>
+                        <tr>
+                            <td>Tempat Tanggal Lahir</td>
+                            <td><input type="text" name="ttl" placeholder="dd/mm/yyyy" size="30"></td>
+                        </tr>
+                        <tr>
+                            <td>Jenis Kelamin</td>
+                            <td>
+                                Laki-Laki <input type="radio" name="jk" value="L"> 
+                                Perempuan <input type="radio" name="jk" value="P">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Nomor Telepon</td>
+                            <td><input type="text" name="telp" placeholder="Telepon" size="30"></td>
+                        </tr>
+                        <tr>
+                            <td>Jurusan</td>
+                            <td>
+                                IPA <input type="radio" name="Jurusan" value="IPA">
+                                IPS <input type="radio" name="Jurusan" value="IPS">
+                                BAHASA <input type="radio" name="Jurusan" value="BAHASA">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Agama</td>
+                            <td>
+                                <select name="agama">
+                                    <option value="Islam">Islam</option>
+                                    <option value="Kristen">Kristen</option>
+                                    <option value="Katolik">Katolik</option>
+                                    <option value="Buddha">Buddha</option>
+                                    <option value="Hindu">Hindu</option>
+                                    <option value="Konghucu">Konghucu</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr> 
+                            <td>Hobi</td>
+                            <td>
+                                Membaca Buku <input type="checkbox" name="hobi[]" value="Membaca Buku">
+                                Menulis <input type="checkbox" name="hobi[]" value="Menulis">
+                                dll <input type="checkbox" name="hobi[]" value="dll">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td valign="top">Alasan/Motivasi untuk mendaftar</td>
+                            <td>
+                                <textarea name="motivasi" rows="10" cols="40" style="font-family: 'Times New Roman';"></textarea>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><b>Foto 3X4</b></td>
+                            <td><input type="file" name="foto"></td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" align="center">
+                                <input type="submit" value="Daftar" style="font-weight: bold;">
+                                <input type="reset" value="Reset" style="font-weight: bold;">
+                            </td>
+                        </tr>
+                    </table>
+                </form>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
